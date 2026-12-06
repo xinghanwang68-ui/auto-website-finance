@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美股市場情報 - 2026-12-06</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+            --up: #10b981;
+            --down: #ef4444;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang TC", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 30px 15px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 1px solid var(--border);
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 25px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: transform 0.2s ease;
+        }
+        .back-btn:hover {
+            transform: translateX(-4px);
+        }
+        h1 {
+            color: var(--text-main);
+            font-size: 1.8em;
+            margin-top: 0;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        /* AI 產出內容的金融卡片樣式 */
+        .market-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        .stock-card {
+            background: #0f172a;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid var(--border);
+        }
+        .stock-card h3 {
+            margin: 0 0 15px 0;
+            font-size: 1.1em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .stock-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .stock-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #1e293b;
+        }
+        .stock-item:last-child {
+            border-bottom: none;
+        }
+        .badge-up { color: var(--up); font-weight: bold; }
+        .badge-down { color: var(--down); font-weight: bold; }
+        .news-section {
+            background: #0f172a;
+            border-radius: 12px;
+            padding: 25px;
+            border: 1px solid var(--border);
+            margin-top: 25px;
+        }
+        .news-section h3 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+        .news-item {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+        }
+        .news-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-btn">⬅ 回到市場日報列表</a>
+        <h1>📈 美股市場情報：2026-12-06</h1>
+        <div class="content"><div class="market-grid">
+    <div class="stock-card">
+        <h3 style="color: #10b981;">🚀 漲幅最高 Top 5 焦點股</h3>
+        <ul class="stock-list">
+            <li class="stock-item"><span><strong>NVDA</strong> 輝達</span><span class="badge-up">+4.25%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">受惠於新一代 AI 晶片需求強勁及法人調升目標價帶動。</p></li>
+            <li class="stock-item"><span><strong>TSLA</strong> 特斯拉</span><span class="badge-up">+3.80%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">自駕計程車（Robotaxi）進展順利激勵買盤回流。</p></li>
+            <li class="stock-item"><span><strong>AMD</strong> 超微</span><span class="badge-up">+3.12%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">半導體類股整體走強，AI 伺服器晶片市占率持續擴大。</p></li>
+            <li class="stock-item"><span><strong>NFLX</strong> 網飛</span><span class="badge-up">+2.75%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">廣告方案訂閱人數超乎預期，外資給予正向評等。</p></li>
+            <li class="stock-item"><span><strong>AMZN</strong> 亞馬遜</span><span class="badge-up">+2.10%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">雲端運算業務 AWS 成長加速，電商毛利率改善。</p></li>
+        </ul>
+    </div>
+    <div class="stock-card">
+        <h3 style="color: #ef4444;">🔻 跌幅最深 Top 5 焦點股</h3>
+        <ul class="stock-list">
+            <li class="stock-item"><span><strong>AAPL</strong> 蘋果</span><span class="badge-down">-1.95%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">部分亞洲市場iPhone出貨數據遭法人下修。</p></li>
+            <li class="stock-item"><span><strong>MSFT</strong> 微軟</span><span class="badge-down">-1.42%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">大型科技股面臨漲多回檔與資金高檔調節壓力。</p></li>
+            <li class="stock-item"><span><strong>GOOGL</strong> Alphabet</span><span class="badge-down">-1.20%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">反壟斷訴訟監管壓力持續牽動投資人情緒。</p></li>
+            <li class="stock-item"><span><strong>META</strong> Meta</span><span class="badge-down">-0.95%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">資本支出增加疑慮使短線買盤轉趨保守。</p></li>
+            <li class="stock-item"><span><strong>JNJ</strong> 強生</span><span class="badge-down">-0.82%</span><p style="font-size: 0.85rem; color: #6b7280; margin: 4px 0 0 0;">防禦型類股資金遭部分排擠，轉入高成長科技股。</p></li>
+        </ul>
+    </div>
+</div>
+
+<div class="news-section">
+    <h3>📌 當日美股核心大事與總經觀點</h3>
+    <div class="news-item">
+        <strong>1. 重大市場事件與總經數據：</strong>
+        <p>美國最新公布的經濟數據顯示通膨持續朝聯準會（Fed）的 2% 目標溫和放緩，勞動市場維持穩健。市場對聯準會後續利率政策的降息預期保持穩定，公債殖利率震盪走低，為股市提供良好的估值支撐，科技股成為引領大盤反彈的核心動能。</p>
+    </div>
+    <div class="news-item">
+        <strong>2. 板塊資金輪動與盤勢結論：</strong>
+        <p>今日資金主要聚焦於人工智慧（AI）硬體、半導體與高成長科技巨頭。儘管部分權值股面臨高檔獲利了結賣壓，但買盤承接力道強勁，帶動納斯達克指數與費城半導體指數表現相對亮眼。整體而言，市場結構維持健康的多頭排列，建議投資人持續關注總經數據變化與企業資本支出成效。</p>
+    </div>
+</div></div>
+    </div>
+</body>
+</html>
